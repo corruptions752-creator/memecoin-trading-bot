@@ -386,27 +386,27 @@
  ],
  "scanner": [
   {
-   "mint": "7nutA3kwRriaeaMXqNgGBaKZFRFNPZ1c1P6QV9KAETCH",
-   "symbol": "TAIL",
-   "price": 0.0001188,
-   "change_5m": 0.0436,
-   "change_1h": 0.10710000000000001,
-   "change_24h": 3.41,
-   "liquidity": 23188.97,
-   "fdv": 118800.0,
-   "volume_24h": 236348.28,
-   "volume_5m": 251.67,
-   "buys_5m": 4,
-   "sells_5m": 0,
-   "buy_ratio": 2.0,
-   "turnover": 10.192271584292014,
-   "age_hours": 17.29784479584959,
-   "confidence": 0.626,
+   "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+   "symbol": "Vibed",
+   "price": 6.539e-05,
+   "change_5m": 0.23850000000000002,
+   "change_1h": 0.1193,
+   "change_24h": 0.45539999999999997,
+   "liquidity": 21131.48,
+   "fdv": 65250.0,
+   "volume_24h": 291040.41,
+   "volume_5m": 1665.3,
+   "buys_5m": 19,
+   "sells_5m": 12,
+   "buy_ratio": 1.5833333333333333,
+   "turnover": 13.772836072059315,
+   "age_hours": 15.815123862557941,
+   "confidence": 0.6758,
    "why": [
-    "5m momentum 4.4%",
-    "turnover 10.2x",
-    "buy/sell 2.00",
-    "liquidity $23,189"
+    "5m momentum 23.9%",
+    "turnover 13.8x",
+    "buy/sell 1.58",
+    "liquidity $21,131"
    ],
    "signal": "AVOID",
    "risk_band": "DANGER",
@@ -415,22 +415,649 @@
     {
      "name": "Liquidity depth",
      "level": "danger",
-     "detail": "$23,189 in the pool"
+     "detail": "$21,131 in the pool"
     },
     {
      "name": "Supply overhang",
      "level": "ok",
-     "detail": "5x more token value than pool depth"
+     "detail": "3x more token value than pool depth"
     },
     {
      "name": "Volume anomaly",
      "level": "ok",
-     "detail": "turnover 10.2x liquidity in 24h"
+     "detail": "turnover 13.8x liquidity in 24h"
     },
     {
      "name": "Slippage",
      "level": "ok",
-     "detail": "0.46% on a $24 order"
+     "detail": "0.48% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "DANGER",
+    "HIGH MOMENTUM"
+   ],
+   "blocked_by": [
+    "pair is 15.8h old, under the 24h minimum",
+    "liquidity $21,131 below floor $60,000"
+   ]
+  },
+  {
+   "mint": "4s2VhJuBuViZeTgmSjbCQSqW2Pnf1GSupmGjdzqsE9Tk",
+   "symbol": "AGENT",
+   "price": 2.027e-05,
+   "change_5m": 0.12689999999999999,
+   "change_1h": 0.2462,
+   "change_24h": 0.2462,
+   "liquidity": 2.66,
+   "fdv": 20277.0,
+   "volume_24h": 119805.99,
+   "volume_5m": 72762.05,
+   "buys_5m": 465,
+   "sells_5m": 245,
+   "buy_ratio": 1.8979591836734695,
+   "turnover": 45039.84586466166,
+   "age_hours": 0.10980777647760179,
+   "confidence": 0.6599,
+   "why": [
+    "5m momentum 12.7%",
+    "turnover 45039.8x",
+    "buy/sell 1.90",
+    "liquidity $3"
+   ],
+   "signal": "AVOID",
+   "risk_band": "DANGER",
+   "risk_score": 33,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "danger",
+     "detail": "$3 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "danger",
+     "detail": "7,623x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "danger",
+     "detail": "turnover 45,039.8x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "danger",
+     "detail": "1796.70% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "DANGER",
+    "HIGH VOLUME",
+    "NEW PAIR"
+   ],
+   "blocked_by": [
+    "pair is 0.1h old, under the 24h minimum",
+    "liquidity $3 below floor $60,000",
+    "pair only 7m old, minimum 30m",
+    "supply overhang 7,623x pool depth, above 300x",
+    "turnover 45040x liquidity suggests wash trading"
+   ]
+  },
+  {
+   "mint": "3P5xVMjPPaizyvPGY76SwZruqUM3m7e7NJeSwRtha9CN",
+   "symbol": "AGENT",
+   "price": 2.119e-05,
+   "change_5m": 0.14859999999999998,
+   "change_1h": 0.9275,
+   "change_24h": 0.9275,
+   "liquidity": 6.22,
+   "fdv": 21194.0,
+   "volume_24h": 243085.23,
+   "volume_5m": 81954.02,
+   "buys_5m": 451,
+   "sells_5m": 270,
+   "buy_ratio": 1.6703703703703703,
+   "turnover": 39081.2266881029,
+   "age_hours": 0.1709188848071628,
+   "confidence": 0.6353,
+   "why": [
+    "5m momentum 14.9%",
+    "turnover 39081.2x",
+    "buy/sell 1.67",
+    "liquidity $6"
+   ],
+   "signal": "AVOID",
+   "risk_band": "DANGER",
+   "risk_score": 33,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "danger",
+     "detail": "$6 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "danger",
+     "detail": "3,407x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "danger",
+     "detail": "turnover 39,081.2x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "danger",
+     "detail": "768.51% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "DANGER",
+    "HIGH VOLUME",
+    "NEW PAIR"
+   ],
+   "blocked_by": [
+    "pair is 0.2h old, under the 24h minimum",
+    "liquidity $6 below floor $60,000",
+    "pair only 10m old, minimum 30m",
+    "supply overhang 3,407x pool depth, above 300x",
+    "turnover 39081x liquidity suggests wash trading"
+   ]
+  },
+  {
+   "mint": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump",
+   "symbol": "Thingy-Bob",
+   "price": 1.389e-05,
+   "change_5m": 0.0406,
+   "change_1h": -0.0537,
+   "change_24h": -0.4253,
+   "liquidity": 6705.79,
+   "fdv": 13894.0,
+   "volume_24h": 184201.08,
+   "volume_5m": 110.44,
+   "buys_5m": 15,
+   "sells_5m": 3,
+   "buy_ratio": 5.0,
+   "turnover": 27.46896040585822,
+   "age_hours": 2.6090450067652595,
+   "confidence": 0.6241,
+   "why": [
+    "5m momentum 4.1%",
+    "turnover 27.5x",
+    "buy/sell 5.00",
+    "liquidity $6,706"
+   ],
+   "signal": "AVOID",
+   "risk_band": "DANGER",
+   "risk_score": 35,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "danger",
+     "detail": "$6,706 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "ok",
+     "detail": "2x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "warn",
+     "detail": "turnover 27.5x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "ok",
+     "detail": "0.96% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "DANGER",
+    "BUY PRESSURE",
+    "NEW PAIR"
+   ],
+   "blocked_by": [
+    "pair is 2.6h old, under the 24h minimum",
+    "liquidity $6,706 below floor $60,000"
+   ]
+  },
+  {
+   "mint": "7GHbfoVxonTcdwJYmuqg371Vo7wjv6cNEe5AqiNMaTqP",
+   "symbol": "AGENT",
+   "price": 1.932e-05,
+   "change_5m": 0.237,
+   "change_1h": 0.6613,
+   "change_24h": 0.6613,
+   "liquidity": 29968.23,
+   "fdv": 19322.0,
+   "volume_24h": 208594.17,
+   "volume_5m": 128104.78,
+   "buys_5m": 608,
+   "sells_5m": 360,
+   "buy_ratio": 1.6888888888888889,
+   "turnover": 6.960510180280918,
+   "age_hours": 0.13036330918471017,
+   "confidence": 0.6165,
+   "why": [
+    "5m momentum 23.7%",
+    "turnover 7.0x",
+    "buy/sell 1.69",
+    "liquidity $29,968"
+   ],
+   "signal": "AVOID",
+   "risk_band": "DANGER",
+   "risk_score": 35,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "danger",
+     "detail": "$29,968 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "ok",
+     "detail": "1x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 7.0x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "ok",
+     "detail": "0.41% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "DANGER",
+    "HIGH MOMENTUM",
+    "NEW PAIR"
+   ],
+   "blocked_by": [
+    "pair is 0.1h old, under the 24h minimum",
+    "liquidity $29,968 below floor $60,000",
+    "pair only 8m old, minimum 30m"
+   ]
+  },
+  {
+   "mint": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+   "symbol": "arc",
+   "price": 0.03058,
+   "change_5m": 0.1413,
+   "change_1h": 0.1297,
+   "change_24h": 0.0745,
+   "liquidity": 2387961.61,
+   "fdv": 30589334.0,
+   "volume_24h": 112101.46,
+   "volume_5m": 0.0,
+   "buys_5m": 1,
+   "sells_5m": 0,
+   "buy_ratio": 2.0,
+   "turnover": 0.046944414654974294,
+   "age_hours": 17601.480800191297,
+   "confidence": 0.5742,
+   "why": [
+    "5m momentum 14.1%",
+    "turnover 0.0x",
+    "buy/sell 2.00",
+    "liquidity $2,387,962"
+   ],
+   "signal": "BUY",
+   "risk_band": "ELEVATED",
+   "risk_score": 70,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "ok",
+     "detail": "$2,387,962 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "ok",
+     "detail": "13x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 0.0x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "ok",
+     "detail": "0.25% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "AI SIGNAL"
+   ],
+   "blocked_by": []
+  },
+  {
+   "mint": "87HFDpxuEBrK2oiSPHzD44pMnuXMVyDqybVmEMG5KjbW",
+   "symbol": "AGENT",
+   "price": 6.842e-06,
+   "change_5m": 0.3496,
+   "change_1h": 0.3496,
+   "change_24h": 0.3496,
+   "liquidity": 11643.67,
+   "fdv": 6842.0,
+   "volume_24h": 10699.6,
+   "volume_5m": 10699.6,
+   "buys_5m": 926,
+   "sells_5m": 125,
+   "buy_ratio": 7.408,
+   "turnover": 0.9189198938135485,
+   "age_hours": 0.07425220727920533,
+   "confidence": 0.5598,
+   "why": [
+    "5m momentum 35.0%",
+    "turnover 0.9x",
+    "buy/sell 7.41",
+    "liquidity $11,644"
+   ],
+   "signal": "AVOID",
+   "risk_band": "DANGER",
+   "risk_score": 35,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "danger",
+     "detail": "$11,644 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "ok",
+     "detail": "1x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 0.9x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "ok",
+     "detail": "0.66% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "DANGER",
+    "HIGH MOMENTUM",
+    "BUY PRESSURE",
+    "NEW PAIR"
+   ],
+   "blocked_by": [
+    "pair is 0.1h old, under the 24h minimum",
+    "liquidity $11,644 below floor $60,000",
+    "24h volume $10,700 below floor $50,000",
+    "pair only 4m old, minimum 30m"
+   ]
+  },
+  {
+   "mint": "8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump",
+   "symbol": "BCAT",
+   "price": 0.0002517,
+   "change_5m": 0.19920000000000002,
+   "change_1h": 1.2,
+   "change_24h": 9.34,
+   "liquidity": 64217.91,
+   "fdv": 251361.0,
+   "volume_24h": 198537.25,
+   "volume_5m": 11764.46,
+   "buys_5m": 557,
+   "sells_5m": 94,
+   "buy_ratio": 5.925531914893617,
+   "turnover": 3.0916180548385954,
+   "age_hours": 2.8493227785163455,
+   "confidence": 0.5543,
+   "why": [
+    "5m momentum 19.9%",
+    "turnover 3.1x",
+    "buy/sell 5.93",
+    "liquidity $64,218"
+   ],
+   "signal": "AVOID",
+   "risk_band": "ELEVATED",
+   "risk_score": 70,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "warn",
+     "detail": "$64,218 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "ok",
+     "detail": "4x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 3.1x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "ok",
+     "detail": "0.33% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "HIGH MOMENTUM",
+    "BUY PRESSURE",
+    "NEW PAIR"
+   ],
+   "blocked_by": [
+    "pair is 2.8h old, under the 24h minimum"
+   ]
+  },
+  {
+   "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+   "symbol": "CALYPSO",
+   "price": 0.0007619,
+   "change_5m": 0.1334,
+   "change_1h": 0.08839999999999999,
+   "change_24h": -0.5027,
+   "liquidity": 32424.21,
+   "fdv": 753889.0,
+   "volume_24h": 458105.8,
+   "volume_5m": 3589.19,
+   "buys_5m": 6,
+   "sells_5m": 30,
+   "buy_ratio": 0.2,
+   "turnover": 14.128510764024783,
+   "age_hours": 58.51084274444315,
+   "confidence": 0.4809,
+   "why": [
+    "5m momentum 13.3%",
+    "turnover 14.1x",
+    "buy/sell 0.20",
+    "liquidity $32,424"
+   ],
+   "signal": "AVOID",
+   "risk_band": "DANGER",
+   "risk_score": 35,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "danger",
+     "detail": "$32,424 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "ok",
+     "detail": "23x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 14.1x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "ok",
+     "detail": "0.40% on a $24 order"
     },
     {
      "name": "Mint authority",
@@ -457,32 +1084,32 @@
     "DANGER"
    ],
    "blocked_by": [
-    "pair is 17.3h old, under the 24h minimum",
-    "liquidity $23,189 below floor $60,000"
+    "liquidity $32,424 below floor $60,000",
+    "sell pressure: buy/sell ratio 0.20"
    ]
   },
   {
-   "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
-   "symbol": "CALYPSO",
-   "price": 0.0009062,
-   "change_5m": 0.0565,
-   "change_1h": -0.1109,
-   "change_24h": -0.4858,
-   "liquidity": 42533.03,
-   "fdv": 896743.0,
-   "volume_24h": 387801.28,
-   "volume_5m": 2579.53,
-   "buys_5m": 20,
-   "sells_5m": 1,
-   "buy_ratio": 20.0,
-   "turnover": 9.11764997697084,
-   "age_hours": 44.23451141456763,
-   "confidence": 0.6118,
+   "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+   "symbol": "TWENIGHT",
+   "price": 2.103e-05,
+   "change_5m": 0.2299,
+   "change_1h": 11.13,
+   "change_24h": 11.13,
+   "liquidity": 0.0,
+   "fdv": 21032.96,
+   "volume_24h": 30090.07,
+   "volume_5m": 7624.39,
+   "buys_5m": 76,
+   "sells_5m": 40,
+   "buy_ratio": 1.9,
+   "turnover": 0.0,
+   "age_hours": 0.20276474197705588,
+   "confidence": 0.4733,
    "why": [
-    "5m momentum 5.7%",
-    "turnover 9.1x",
-    "buy/sell 20.00",
-    "liquidity $42,533"
+    "5m momentum 23.0%",
+    "turnover 0.0x",
+    "buy/sell 1.90",
+    "liquidity $0"
    ],
    "signal": "AVOID",
    "risk_band": "DANGER",
@@ -491,22 +1118,12 @@
     {
      "name": "Liquidity depth",
      "level": "danger",
-     "detail": "$42,533 in the pool"
-    },
-    {
-     "name": "Supply overhang",
-     "level": "ok",
-     "detail": "21x more token value than pool depth"
+     "detail": "$0 in the pool"
     },
     {
      "name": "Volume anomaly",
      "level": "ok",
-     "detail": "turnover 9.1x liquidity in 24h"
-    },
-    {
-     "name": "Slippage",
-     "level": "ok",
-     "detail": "0.36% on a $24 order"
+     "detail": "turnover 0.0x liquidity in 24h"
     },
     {
      "name": "Mint authority",
@@ -531,33 +1148,107 @@
    ],
    "badges": [
     "DANGER",
-    "BUY PRESSURE"
+    "HIGH MOMENTUM",
+    "NEW PAIR"
    ],
    "blocked_by": [
-    "liquidity $42,533 below floor $60,000"
+    "pair is 0.2h old, under the 24h minimum",
+    "liquidity $0 below floor $60,000",
+    "24h volume $30,090 below floor $50,000",
+    "pair only 12m old, minimum 30m"
    ]
   },
   {
-   "mint": "7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH",
-   "symbol": "DAEMON",
-   "price": 1.592e-05,
-   "change_5m": 0.2577,
-   "change_1h": -0.0667,
-   "change_24h": 1.85,
+   "mint": "A14UQ9eepL8jZ8qJQzg3NdJsdKhCNQh79tvGpaQELoCK",
+   "symbol": "Kelock",
+   "price": 2.247e-06,
+   "change_5m": 0.1895,
+   "change_1h": 0.1895,
+   "change_24h": 0.1895,
    "liquidity": 0.0,
-   "fdv": 15928.94,
-   "volume_24h": 116590.23,
-   "volume_5m": 838.28,
-   "buys_5m": 8,
-   "sells_5m": 1,
-   "buy_ratio": 8.0,
+   "fdv": 2247.31,
+   "volume_24h": 307.86,
+   "volume_5m": 307.86,
+   "buys_5m": 2,
+   "sells_5m": 0,
+   "buy_ratio": 2.0,
    "turnover": 0.0,
-   "age_hours": 5.911027776135339,
-   "confidence": 0.507,
+   "age_hours": 0.010264759924676682,
+   "confidence": 0.4653,
    "why": [
-    "5m momentum 25.8%",
+    "5m momentum 18.9%",
     "turnover 0.0x",
-    "buy/sell 8.00",
+    "buy/sell 2.00",
+    "liquidity $0"
+   ],
+   "signal": "AVOID",
+   "risk_band": "DANGER",
+   "risk_score": 35,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "danger",
+     "detail": "$0 in the pool"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 0.0x liquidity in 24h"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "DANGER",
+    "HIGH MOMENTUM",
+    "NEW PAIR"
+   ],
+   "blocked_by": [
+    "pair is 0.0h old, under the 24h minimum",
+    "liquidity $0 below floor $60,000",
+    "24h volume $308 below floor $50,000",
+    "pair only 1m old, minimum 30m"
+   ]
+  },
+  {
+   "mint": "6kyCj4XaAP9wdPuhUips9nE45Zr4nH9Zii4Guj2Gpump",
+   "symbol": "GOATFACE",
+   "price": 1.282e-05,
+   "change_5m": 0.1825,
+   "change_1h": 0.2859,
+   "change_24h": 2.27,
+   "liquidity": 0.0,
+   "fdv": 12820.2,
+   "volume_24h": 43437.82,
+   "volume_5m": 446.28,
+   "buys_5m": 6,
+   "sells_5m": 1,
+   "buy_ratio": 6.0,
+   "turnover": 0.0,
+   "age_hours": 17656.525264737607,
+   "confidence": 0.461,
+   "why": [
+    "5m momentum 18.2%",
+    "turnover 0.0x",
+    "buy/sell 6.00",
     "liquidity $0"
    ],
    "signal": "AVOID",
@@ -600,458 +1291,29 @@
     "HIGH MOMENTUM"
    ],
    "blocked_by": [
-    "pair is 5.9h old, under the 24h minimum",
-    "liquidity $0 below floor $60,000"
-   ]
-  },
-  {
-   "mint": "6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS",
-   "symbol": "EPEP",
-   "price": 4.618e-05,
-   "change_5m": 0.21539999999999998,
-   "change_1h": 0.9819,
-   "change_24h": 0.9819,
-   "liquidity": 13749.18,
-   "fdv": 46187.0,
-   "volume_24h": 27574.98,
-   "volume_5m": 3214.96,
-   "buys_5m": 60,
-   "sells_5m": 36,
-   "buy_ratio": 1.6666666666666667,
-   "turnover": 2.005572695971687,
-   "age_hours": 0.9640833793746101,
-   "confidence": 0.4757,
-   "why": [
-    "5m momentum 21.5%",
-    "turnover 2.0x",
-    "buy/sell 1.67",
-    "liquidity $13,749"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$13,749 in the pool"
-    },
-    {
-     "name": "Supply overhang",
-     "level": "ok",
-     "detail": "3x more token value than pool depth"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 2.0x liquidity in 24h"
-    },
-    {
-     "name": "Slippage",
-     "level": "ok",
-     "detail": "0.60% on a $24 order"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER",
-    "HIGH MOMENTUM",
-    "NEW PAIR"
-   ],
-   "blocked_by": [
-    "pair is 1.0h old, under the 24h minimum",
-    "liquidity $13,749 below floor $60,000",
-    "24h volume $27,575 below floor $50,000"
-   ]
-  },
-  {
-   "mint": "4tGPKCkAaoEf4oDbQrhrA4Sd3UgEQUBn6wSBjwZPEzWi",
-   "symbol": "WOJB",
-   "price": 1.699e-05,
-   "change_5m": 0.3063,
-   "change_1h": 6.37,
-   "change_24h": 6.37,
-   "liquidity": 0.0,
-   "fdv": 16997.08,
-   "volume_24h": 88667.25,
-   "volume_5m": 3577.86,
-   "buys_5m": 96,
-   "sells_5m": 62,
-   "buy_ratio": 1.5483870967741935,
-   "turnover": 0.0,
-   "age_hours": 0.5344865106211768,
-   "confidence": 0.4615,
-   "why": [
-    "5m momentum 30.6%",
-    "turnover 0.0x",
-    "buy/sell 1.55",
-    "liquidity $0"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$0 in the pool"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 0.0x liquidity in 24h"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER",
-    "HIGH MOMENTUM",
-    "NEW PAIR"
-   ],
-   "blocked_by": [
-    "pair is 0.5h old, under the 24h minimum",
-    "liquidity $0 below floor $60,000"
-   ]
-  },
-  {
-   "mint": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
-   "symbol": "EMBER",
-   "price": 0.002017,
-   "change_5m": 0.0394,
-   "change_1h": -0.11699999999999999,
-   "change_24h": -0.1167,
-   "liquidity": 214902.26,
-   "fdv": 1939385.0,
-   "volume_24h": 104751.85,
-   "volume_5m": 2070.95,
-   "buys_5m": 11,
-   "sells_5m": 1,
-   "buy_ratio": 11.0,
-   "turnover": 0.48743949924025926,
-   "age_hours": 2274.033955890073,
-   "confidence": 0.421,
-   "why": [
-    "5m momentum 3.9%",
-    "turnover 0.5x",
-    "buy/sell 11.00",
-    "liquidity $214,902"
-   ],
-   "signal": "WATCH",
-   "risk_band": "ELEVATED",
-   "risk_score": 70,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "warn",
-     "detail": "$214,902 in the pool"
-    },
-    {
-     "name": "Supply overhang",
-     "level": "ok",
-     "detail": "9x more token value than pool depth"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 0.5x liquidity in 24h"
-    },
-    {
-     "name": "Slippage",
-     "level": "ok",
-     "detail": "0.27% on a $24 order"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "BUY PRESSURE",
-    "WATCH"
-   ],
-   "blocked_by": []
-  },
-  {
-   "mint": "CDAKC6N1whXeC4uLHK1GcJu6KqVJGHcpMMJvh8bmpump",
-   "symbol": "BOATS",
-   "price": 4.552e-06,
-   "change_5m": 0.4017,
-   "change_1h": 0.4017,
-   "change_24h": 0.4017,
-   "liquidity": 0.0,
-   "fdv": 4552.06,
-   "volume_24h": 3308.17,
-   "volume_5m": 3308.17,
-   "buys_5m": 46,
-   "sells_5m": 31,
-   "buy_ratio": 1.4838709677419355,
-   "turnover": 0.0,
-   "age_hours": 0.08587544500827789,
-   "confidence": 0.4189,
-   "why": [
-    "5m momentum 40.2%",
-    "turnover 0.0x",
-    "buy/sell 1.48",
-    "liquidity $0"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$0 in the pool"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 0.0x liquidity in 24h"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER",
-    "HIGH MOMENTUM",
-    "NEW PAIR"
-   ],
-   "blocked_by": [
-    "pair is 0.1h old, under the 24h minimum",
     "liquidity $0 below floor $60,000",
-    "24h volume $3,308 below floor $50,000",
-    "pair only 5m old, minimum 30m"
+    "24h volume $43,438 below floor $50,000"
    ]
   },
   {
-   "mint": "BLgARsgj6uvV7qgW3ZQnkgemHabGpNGMvGxeKz44pump",
-   "symbol": "CONCENTRIC",
-   "price": 4.399e-06,
-   "change_5m": 0.5794,
-   "change_1h": 0.5794,
-   "change_24h": 0.5794,
+   "mint": "FCVDFZJrDRe9KGH93dNXyj9uFUHBCLssdt2MaVweaTMS",
+   "symbol": "WICK",
+   "price": 3.528e-06,
+   "change_5m": 0.0852,
+   "change_1h": 0.34009999999999996,
+   "change_24h": 1.11,
    "liquidity": 0.0,
-   "fdv": 4400.0,
-   "volume_24h": 821.79,
-   "volume_5m": 821.79,
-   "buys_5m": 24,
-   "sells_5m": 0,
-   "buy_ratio": 2.0,
-   "turnover": 0.0,
-   "age_hours": 0.0180976484881507,
-   "confidence": 0.3962,
-   "why": [
-    "5m momentum 57.9%",
-    "turnover 0.0x",
-    "buy/sell 2.00",
-    "liquidity $0"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$0 in the pool"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 0.0x liquidity in 24h"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER",
-    "HIGH MOMENTUM",
-    "BUY PRESSURE",
-    "NEW PAIR"
-   ],
-   "blocked_by": [
-    "pair is 0.0h old, under the 24h minimum",
-    "liquidity $0 below floor $60,000",
-    "24h volume $822 below floor $50,000",
-    "pair only 1m old, minimum 30m"
-   ]
-  },
-  {
-   "mint": "5WKoW9Bheef6x2zzRA2PYoahvEPNNXozH2by6Hzcpump",
-   "symbol": "Jo\u00e3o",
-   "price": 5.266e-06,
-   "change_5m": 0.0552,
-   "change_1h": -0.2468,
-   "change_24h": 2.11,
-   "liquidity": 0.0,
-   "fdv": 5266.33,
-   "volume_24h": 53835.3,
-   "volume_5m": 476.35,
-   "buys_5m": 10,
-   "sells_5m": 5,
-   "buy_ratio": 2.0,
-   "turnover": 0.0,
-   "age_hours": 13.403375380966398,
-   "confidence": 0.3831,
-   "why": [
-    "5m momentum 5.5%",
-    "turnover 0.0x",
-    "buy/sell 2.00",
-    "liquidity $0"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$0 in the pool"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 0.0x liquidity in 24h"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER",
-    "BUY PRESSURE"
-   ],
-   "blocked_by": [
-    "pair is 13.4h old, under the 24h minimum",
-    "liquidity $0 below floor $60,000"
-   ]
-  },
-  {
-   "mint": "EQr7ykgfqKLLqHpwHKHRi416LQLT3k6zN35phvhDpump",
-   "symbol": "SATCAT",
-   "price": 5.544e-06,
-   "change_5m": 0.0373,
-   "change_1h": 0.0373,
-   "change_24h": 0.0373,
-   "liquidity": 0.0,
-   "fdv": 5544.95,
-   "volume_24h": 1535.16,
-   "volume_5m": 1535.16,
-   "buys_5m": 14,
-   "sells_5m": 4,
+   "fdv": 3528.3,
+   "volume_24h": 37416.5,
+   "volume_5m": 236.5,
+   "buys_5m": 7,
+   "sells_5m": 2,
    "buy_ratio": 3.5,
    "turnover": 0.0,
-   "age_hours": 0.019486534661716886,
-   "confidence": 0.3721,
+   "age_hours": 1.788042543530464,
+   "confidence": 0.4014,
    "why": [
-    "5m momentum 3.7%",
+    "5m momentum 8.5%",
     "turnover 0.0x",
     "buy/sell 3.50",
     "liquidity $0"
@@ -1093,252 +1355,35 @@
    ],
    "badges": [
     "DANGER",
-    "BUY PRESSURE",
     "NEW PAIR"
    ],
    "blocked_by": [
-    "pair is 0.0h old, under the 24h minimum",
+    "pair is 1.8h old, under the 24h minimum",
     "liquidity $0 below floor $60,000",
-    "24h volume $1,535 below floor $50,000",
-    "pair only 1m old, minimum 30m"
+    "24h volume $37,416 below floor $50,000"
    ]
   },
   {
-   "mint": "7qQRYFn6xmfiSSVLkxUEtmcrBjoeYVTd7g9TLAC5pump",
-   "symbol": "GIFT",
-   "price": 1.453e-05,
-   "change_5m": 0.0351,
-   "change_1h": 0.0275,
-   "change_24h": 6.07,
+   "mint": "GgSBR7dgStkR7wqBTv8vQ8Vo7gcjRXEYdPKrEk9Epump",
+   "symbol": "INU",
+   "price": 1.979e-06,
+   "change_5m": 0.21,
+   "change_1h": 0.21,
+   "change_24h": 0.21,
    "liquidity": 0.0,
-   "fdv": 14539.7,
-   "volume_24h": 79660.92,
-   "volume_5m": 95.2,
+   "fdv": 1979.12,
+   "volume_24h": 16.0,
+   "volume_5m": 16.0,
    "buys_5m": 3,
-   "sells_5m": 1,
-   "buy_ratio": 3.0,
+   "sells_5m": 2,
+   "buy_ratio": 1.5,
    "turnover": 0.0,
-   "age_hours": 20.711708703372214,
-   "confidence": 0.3708,
+   "age_hours": 0.038330533504486085,
+   "confidence": 0.3945,
    "why": [
-    "5m momentum 3.5%",
+    "5m momentum 21.0%",
     "turnover 0.0x",
-    "buy/sell 3.00",
-    "liquidity $0"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$0 in the pool"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 0.0x liquidity in 24h"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER"
-   ],
-   "blocked_by": [
-    "pair is 20.7h old, under the 24h minimum",
-    "liquidity $0 below floor $60,000"
-   ]
-  },
-  {
-   "mint": "28ngVnoVG4ss7TivaYENFw8t2nXRYA23bB82jv4Apump",
-   "symbol": "penisguy",
-   "price": 2.429e-06,
-   "change_5m": 0.0213,
-   "change_1h": 0.2898,
-   "change_24h": 0.2898,
-   "liquidity": 0.0,
-   "fdv": 2429.61,
-   "volume_24h": 33541.56,
-   "volume_5m": 291.9,
-   "buys_5m": 8,
-   "sells_5m": 4,
-   "buy_ratio": 2.0,
-   "turnover": 0.0,
-   "age_hours": 0.982694436179267,
-   "confidence": 0.3623,
-   "why": [
-    "5m momentum 2.1%",
-    "turnover 0.0x",
-    "buy/sell 2.00",
-    "liquidity $0"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$0 in the pool"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 0.0x liquidity in 24h"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER",
-    "BUY PRESSURE",
-    "NEW PAIR"
-   ],
-   "blocked_by": [
-    "pair is 1.0h old, under the 24h minimum",
-    "liquidity $0 below floor $60,000",
-    "24h volume $33,542 below floor $50,000"
-   ]
-  },
-  {
-   "mint": "C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump",
-   "symbol": "BIRD",
-   "price": 1.492e-05,
-   "change_5m": 0.12050000000000001,
-   "change_1h": -0.5133,
-   "change_24h": -0.4119,
-   "liquidity": 7002.03,
-   "fdv": 14922.0,
-   "volume_24h": 256914.22,
-   "volume_5m": 499.2,
-   "buys_5m": 20,
-   "sells_5m": 9,
-   "buy_ratio": 2.2222222222222223,
-   "turnover": 36.69139092520312,
-   "age_hours": 2.2926945140626693,
-   "confidence": 0.3365,
-   "why": [
-    "5m momentum 12.1%",
-    "turnover 36.7x",
-    "buy/sell 2.22",
-    "liquidity $7,002",
-    "1h trend badly negative; halving score"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$7,002 in the pool"
-    },
-    {
-     "name": "Supply overhang",
-     "level": "ok",
-     "detail": "2x more token value than pool depth"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "warn",
-     "detail": "turnover 36.7x liquidity in 24h"
-    },
-    {
-     "name": "Slippage",
-     "level": "ok",
-     "detail": "0.93% on a $24 order"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER",
-    "BUY PRESSURE",
-    "HIGH VOLUME",
-    "NEW PAIR"
-   ],
-   "blocked_by": [
-    "pair is 2.3h old, under the 24h minimum",
-    "liquidity $7,002 below floor $60,000"
-   ]
-  },
-  {
-   "mint": "CnB4obqxSCdciuvwLLpEUsfrYZterHDLAuYezUZ7mV8w",
-   "symbol": "MC",
-   "price": 5.141e-06,
-   "change_5m": 0.1818,
-   "change_1h": 0.335,
-   "change_24h": 0.335,
-   "liquidity": 0.0,
-   "fdv": 5141.91,
-   "volume_24h": 87511.85,
-   "volume_5m": 923.86,
-   "buys_5m": 8,
-   "sells_5m": 7,
-   "buy_ratio": 1.1428571428571428,
-   "turnover": 0.0,
-   "age_hours": 0.6197643099228541,
-   "confidence": 0.3177,
-   "why": [
-    "5m momentum 18.2%",
-    "turnover 0.0x",
-    "buy/sell 1.14",
+    "buy/sell 1.50",
     "liquidity $0"
    ],
    "signal": "AVOID",
@@ -1382,32 +1427,34 @@
     "NEW PAIR"
    ],
    "blocked_by": [
-    "pair is 0.6h old, under the 24h minimum",
-    "liquidity $0 below floor $60,000"
+    "pair is 0.0h old, under the 24h minimum",
+    "liquidity $0 below floor $60,000",
+    "24h volume $16 below floor $50,000",
+    "pair only 2m old, minimum 30m"
    ]
   },
   {
-   "mint": "4nSRQK6B9x3BdssQyVf8ZEgkDdpTJdqYn8xPvFdQmeme",
-   "symbol": "MEME",
-   "price": 3.309e-05,
-   "change_5m": 0.0253,
-   "change_1h": -0.2812,
-   "change_24h": 0.1294,
-   "liquidity": 12766.81,
-   "fdv": 33099.0,
-   "volume_24h": 41407.31,
-   "volume_5m": 215.16,
+   "mint": "B4mZYEhe19Q3BsFB8ukG7sf8f3AKcA6CoRp7pPDBUray",
+   "symbol": "MIND",
+   "price": 6.296e-06,
+   "change_5m": 0.0634,
+   "change_1h": 0.2459,
+   "change_24h": 0.5808,
+   "liquidity": 6.42,
+   "fdv": 6297.0,
+   "volume_24h": 0.67,
+   "volume_5m": 0.09,
    "buys_5m": 2,
-   "sells_5m": 6,
-   "buy_ratio": 0.3333333333333333,
-   "turnover": 3.243356014540829,
-   "age_hours": 434.71177041067017,
-   "confidence": 0.2459,
+   "sells_5m": 0,
+   "buy_ratio": 2.0,
+   "turnover": 0.10436137071651092,
+   "age_hours": 4.013489466971821,
+   "confidence": 0.3907,
    "why": [
-    "5m momentum 2.5%",
-    "turnover 3.2x",
-    "buy/sell 0.33",
-    "liquidity $12,767"
+    "5m momentum 6.3%",
+    "turnover 0.1x",
+    "buy/sell 2.00",
+    "liquidity $6"
    ],
    "signal": "AVOID",
    "risk_band": "DANGER",
@@ -1416,12 +1463,158 @@
     {
      "name": "Liquidity depth",
      "level": "danger",
-     "detail": "$12,767 in the pool"
+     "detail": "$6 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "danger",
+     "detail": "981x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 0.1x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "danger",
+     "detail": "744.58% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "DANGER"
+   ],
+   "blocked_by": [
+    "pair is 4.0h old, under the 24h minimum",
+    "liquidity $6 below floor $60,000",
+    "24h volume $1 below floor $50,000",
+    "supply overhang 981x pool depth, above 300x"
+   ]
+  },
+  {
+   "mint": "DCwZ6UKRiCnRJtgqNRz3bcHzDB11onaQL1Znf1CBpump",
+   "symbol": "JERRYLOB",
+   "price": 2.938e-06,
+   "change_5m": 0.0974,
+   "change_1h": 0.6239,
+   "change_24h": 0.7894,
+   "liquidity": 0.0,
+   "fdv": 2938.75,
+   "volume_24h": 3579.77,
+   "volume_5m": 648.12,
+   "buys_5m": 16,
+   "sells_5m": 11,
+   "buy_ratio": 1.4545454545454546,
+   "turnover": 0.0,
+   "age_hours": 1.243179407318433,
+   "confidence": 0.318,
+   "why": [
+    "5m momentum 9.7%",
+    "turnover 0.0x",
+    "buy/sell 1.45",
+    "liquidity $0"
+   ],
+   "signal": "AVOID",
+   "risk_band": "DANGER",
+   "risk_score": 35,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "danger",
+     "detail": "$0 in the pool"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 0.0x liquidity in 24h"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "DANGER",
+    "NEW PAIR"
+   ],
+   "blocked_by": [
+    "pair is 1.2h old, under the 24h minimum",
+    "liquidity $0 below floor $60,000",
+    "24h volume $3,580 below floor $50,000"
+   ]
+  },
+  {
+   "mint": "3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH",
+   "symbol": "INSCRIBOOR",
+   "price": 0.0001871,
+   "change_5m": 0.1449,
+   "change_1h": 0.2122,
+   "change_24h": 0.584,
+   "liquidity": 29284.6,
+   "fdv": 187137.0,
+   "volume_24h": 93332.01,
+   "volume_5m": 1394.09,
+   "buys_5m": 5,
+   "sells_5m": 8,
+   "buy_ratio": 0.625,
+   "turnover": 3.1870679469755436,
+   "age_hours": 584.6525094452832,
+   "confidence": 0.3176,
+   "why": [
+    "5m momentum 14.5%",
+    "turnover 3.2x",
+    "buy/sell 0.62",
+    "liquidity $29,285"
+   ],
+   "signal": "AVOID",
+   "risk_band": "DANGER",
+   "risk_score": 35,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "danger",
+     "detail": "$29,285 in the pool"
     },
     {
      "name": "Supply overhang",
      "level": "ok",
-     "detail": "3x more token value than pool depth"
+     "detail": "6x more token value than pool depth"
     },
     {
      "name": "Volume anomaly",
@@ -1431,7 +1624,7 @@
     {
      "name": "Slippage",
      "level": "ok",
-     "detail": "0.62% on a $24 order"
+     "detail": "0.41% on a $24 order"
     },
     {
      "name": "Mint authority",
@@ -1458,111 +1651,31 @@
     "DANGER"
    ],
    "blocked_by": [
-    "liquidity $12,767 below floor $60,000",
-    "24h volume $41,407 below floor $50,000",
-    "sell pressure: buy/sell ratio 0.33"
+    "liquidity $29,285 below floor $60,000",
+    "sell pressure: buy/sell ratio 0.62"
    ]
   },
   {
-   "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
-   "symbol": "Vibed",
-   "price": 3.641e-05,
-   "change_5m": 0.0417,
-   "change_1h": -0.3062,
-   "change_24h": -0.1895,
-   "liquidity": 14995.49,
-   "fdv": 36338.0,
-   "volume_24h": 64225.61,
-   "volume_5m": 583.75,
-   "buys_5m": 10,
-   "sells_5m": 2,
-   "buy_ratio": 5.0,
-   "turnover": 4.282995087189549,
-   "age_hours": 1.5388056088818445,
-   "confidence": 0.2409,
-   "why": [
-    "5m momentum 4.2%",
-    "turnover 4.3x",
-    "buy/sell 5.00",
-    "liquidity $14,995",
-    "1h trend badly negative; halving score"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$14,995 in the pool"
-    },
-    {
-     "name": "Supply overhang",
-     "level": "ok",
-     "detail": "2x more token value than pool depth"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 4.3x liquidity in 24h"
-    },
-    {
-     "name": "Slippage",
-     "level": "ok",
-     "detail": "0.57% on a $24 order"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER",
-    "BUY PRESSURE",
-    "NEW PAIR"
-   ],
-   "blocked_by": [
-    "pair is 1.5h old, under the 24h minimum",
-    "liquidity $14,995 below floor $60,000"
-   ]
-  },
-  {
-   "mint": "5YPiz9Bc2moZTVrAjKMYg7XthNy7BjkfVbAG5zhYuh2E",
-   "symbol": "Stable",
-   "price": 7.366e-06,
-   "change_5m": 0.6201,
-   "change_1h": 0.6201,
-   "change_24h": 0.6201,
+   "mint": "7u8nxCZvgXtgKnFcRi6uGWNRRcqB386oCqPUg86Bpump",
+   "symbol": "titcoin",
+   "price": 9.113e-06,
+   "change_5m": 0.5938,
+   "change_1h": 1.54,
+   "change_24h": 1.54,
    "liquidity": 0.0,
-   "fdv": 7366.27,
-   "volume_24h": 19155.51,
-   "volume_5m": 19155.51,
-   "buys_5m": 343,
-   "sells_5m": 326,
-   "buy_ratio": 1.0521472392638036,
+   "fdv": 9113.86,
+   "volume_24h": 18875.45,
+   "volume_5m": 7793.77,
+   "buys_5m": 112,
+   "sells_5m": 80,
+   "buy_ratio": 1.4,
    "turnover": 0.0,
-   "age_hours": 0.06643096049626668,
-   "confidence": 0.2133,
+   "age_hours": 0.22276474946075014,
+   "confidence": 0.2874,
    "why": [
-    "5m momentum 62.0%",
+    "5m momentum 59.4%",
     "turnover 0.0x",
-    "buy/sell 1.05",
+    "buy/sell 1.40",
     "liquidity $0"
    ],
    "signal": "AVOID",
@@ -1606,33 +1719,33 @@
     "NEW PAIR"
    ],
    "blocked_by": [
-    "pair is 0.1h old, under the 24h minimum",
+    "pair is 0.2h old, under the 24h minimum",
     "liquidity $0 below floor $60,000",
-    "24h volume $19,156 below floor $50,000",
-    "pair only 4m old, minimum 30m"
+    "24h volume $18,875 below floor $50,000",
+    "pair only 13m old, minimum 30m"
    ]
   },
   {
-   "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
-   "symbol": "ORDILINK",
-   "price": 3.912e-05,
-   "change_5m": 0.042,
-   "change_1h": 0.4301,
-   "change_24h": 2.03,
+   "mint": "7BBoQfV3jK6rt4Sc3kg7rXozv1pXxuaMPLDLxikapump",
+   "symbol": "Qtree",
+   "price": 7.187e-06,
+   "change_5m": 0.058899999999999994,
+   "change_1h": 3.17,
+   "change_24h": 3.17,
    "liquidity": 0.0,
-   "fdv": 39122.56,
-   "volume_24h": 29527.05,
-   "volume_5m": 335.56,
-   "buys_5m": 4,
-   "sells_5m": 5,
-   "buy_ratio": 0.8,
+   "fdv": 7187.96,
+   "volume_24h": 34238.62,
+   "volume_5m": 2398.91,
+   "buys_5m": 39,
+   "sells_5m": 60,
+   "buy_ratio": 0.65,
    "turnover": 0.0,
-   "age_hours": 53.695597608486814,
-   "confidence": 0.175,
+   "age_hours": 0.9399869747956594,
+   "confidence": 0.1853,
    "why": [
-    "5m momentum 4.2%",
+    "5m momentum 5.9%",
     "turnover 0.0x",
-    "buy/sell 0.80",
+    "buy/sell 0.65",
     "liquidity $0"
    ],
    "signal": "AVOID",
@@ -1671,101 +1784,32 @@
     }
    ],
    "badges": [
-    "DANGER"
+    "DANGER",
+    "NEW PAIR"
    ],
    "blocked_by": [
+    "pair is 0.9h old, under the 24h minimum",
     "liquidity $0 below floor $60,000",
-    "24h volume $29,527 below floor $50,000"
+    "24h volume $34,239 below floor $50,000",
+    "sell pressure: buy/sell ratio 0.65"
    ]
   },
   {
-   "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-   "symbol": "hacked",
-   "price": 0.0001591,
-   "change_5m": -0.0356,
-   "change_1h": -0.057300000000000004,
-   "change_24h": -0.5379,
-   "liquidity": 28696.72,
-   "fdv": 157385.0,
-   "volume_24h": 345335.72,
-   "volume_5m": 659.6,
-   "buys_5m": 6,
-   "sells_5m": 6,
-   "buy_ratio": 1.0,
-   "turnover": 12.033978796182977,
-   "age_hours": 434.38380553676024,
-   "confidence": 0.0,
-   "why": [
-    "5m momentum -3.6% below entry threshold"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$28,697 in the pool"
-    },
-    {
-     "name": "Supply overhang",
-     "level": "ok",
-     "detail": "5x more token value than pool depth"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 12.0x liquidity in 24h"
-    },
-    {
-     "name": "Slippage",
-     "level": "ok",
-     "detail": "0.42% on a $24 order"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER"
-   ],
-   "blocked_by": [
-    "liquidity $28,697 below floor $60,000"
-   ]
-  },
-  {
-   "mint": "CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump",
-   "symbol": "FOMOCAT",
-   "price": 1.685e-05,
-   "change_5m": -0.0012,
-   "change_1h": -0.0151,
-   "change_24h": 9.2,
+   "mint": "FC773fdv7r7bppWD58tiVFheMZt2qpvQEmoVebHYpump",
+   "symbol": "WST",
+   "price": 6.34e-06,
+   "change_5m": -0.0005,
+   "change_1h": -0.0415,
+   "change_24h": 2.95,
    "liquidity": 0.0,
-   "fdv": 16855.51,
-   "volume_24h": 32035.52,
-   "volume_5m": 2.02,
-   "buys_5m": 1,
+   "fdv": 6340.71,
+   "volume_24h": 50715.68,
+   "volume_5m": 68.54,
+   "buys_5m": 2,
    "sells_5m": 1,
-   "buy_ratio": 1.0,
+   "buy_ratio": 2.0,
    "turnover": 0.0,
-   "age_hours": 23.530194432470534,
+   "age_hours": 17.1862349527412,
    "confidence": 0.0,
    "why": [
     "5m momentum -0.1% below entry threshold"
@@ -1809,30 +1853,29 @@
     "DANGER"
    ],
    "blocked_by": [
-    "pair is 23.5h old, under the 24h minimum",
-    "liquidity $0 below floor $60,000",
-    "24h volume $32,036 below floor $50,000"
+    "pair is 17.2h old, under the 24h minimum",
+    "liquidity $0 below floor $60,000"
    ]
   },
   {
-   "mint": "EwSDgNvnUBvneAwfNNM2d1WxNaP8WEuATwVEVe7Upump",
-   "symbol": "TAOTAO",
-   "price": 2.299e-06,
-   "change_5m": -0.141,
-   "change_1h": -0.19699999999999998,
-   "change_24h": -0.19699999999999998,
+   "mint": "D6no1WWcqFtWjnNtnpiie7rHHiAf1G2bmV5wz6hapump",
+   "symbol": "CINU",
+   "price": 6.211e-06,
+   "change_5m": -0.2198,
+   "change_1h": 0.7806000000000001,
+   "change_24h": 0.7806000000000001,
    "liquidity": 0.0,
-   "fdv": 2299.11,
-   "volume_24h": 36926.61,
-   "volume_5m": 135.87,
-   "buys_5m": 6,
-   "sells_5m": 10,
-   "buy_ratio": 0.6,
+   "fdv": 6211.83,
+   "volume_24h": 25375.18,
+   "volume_5m": 1914.87,
+   "buys_5m": 22,
+   "sells_5m": 28,
+   "buy_ratio": 0.7857142857142857,
    "turnover": 0.0,
-   "age_hours": 0.8304722173346414,
+   "age_hours": 0.49456828984949325,
    "confidence": 0.0,
    "why": [
-    "5m momentum -14.1% below entry threshold"
+    "5m momentum -22.0% below entry threshold"
    ],
    "signal": "AVOID",
    "risk_band": "DANGER",
@@ -1874,31 +1917,32 @@
     "NEW PAIR"
    ],
    "blocked_by": [
-    "pair is 0.8h old, under the 24h minimum",
+    "pair is 0.5h old, under the 24h minimum",
     "liquidity $0 below floor $60,000",
-    "24h volume $36,927 below floor $50,000",
-    "sell pressure: buy/sell ratio 0.60"
+    "24h volume $25,375 below floor $50,000",
+    "pair only 30m old, minimum 30m",
+    "sell pressure: buy/sell ratio 0.79"
    ]
   },
   {
-   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-   "symbol": "QI",
-   "price": 0.0003004,
-   "change_5m": 0.0004,
-   "change_1h": -0.057999999999999996,
-   "change_24h": -0.061200000000000004,
-   "liquidity": 59379.53,
-   "fdv": 286184.0,
-   "volume_24h": 55803.98,
-   "volume_5m": 31.77,
+   "mint": "Fi14axrwGvsvJ6AJadzvwLs1S8Hoz8BnZ8nVKyBKpump",
+   "symbol": "openweights",
+   "price": 2.352e-06,
+   "change_5m": -0.0014000000000000002,
+   "change_1h": -0.2593,
+   "change_24h": -0.733,
+   "liquidity": 0.0,
+   "fdv": 2352.57,
+   "volume_24h": 104708.3,
+   "volume_5m": 0.19,
    "buys_5m": 2,
    "sells_5m": 0,
    "buy_ratio": 2.0,
-   "turnover": 0.9397848046288007,
-   "age_hours": 1571.6488055574894,
+   "turnover": 0.0,
+   "age_hours": 1.5951238470607334,
    "confidence": 0.0,
    "why": [
-    "5m momentum 0.0% below entry threshold"
+    "5m momentum -0.1% below entry threshold"
    ],
    "signal": "AVOID",
    "risk_band": "DANGER",
@@ -1907,165 +1951,12 @@
     {
      "name": "Liquidity depth",
      "level": "danger",
-     "detail": "$59,380 in the pool"
-    },
-    {
-     "name": "Supply overhang",
-     "level": "ok",
-     "detail": "5x more token value than pool depth"
+     "detail": "$0 in the pool"
     },
     {
      "name": "Volume anomaly",
      "level": "ok",
-     "detail": "turnover 0.9x liquidity in 24h"
-    },
-    {
-     "name": "Slippage",
-     "level": "ok",
-     "detail": "0.33% on a $24 order"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [
-    "DANGER"
-   ],
-   "blocked_by": [
-    "liquidity $59,380 below floor $60,000"
-   ]
-  },
-  {
-   "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-   "symbol": "CBUCKS",
-   "price": 0.002535,
-   "change_5m": -0.0088,
-   "change_1h": -0.0077,
-   "change_24h": 0.0919,
-   "liquidity": 182851.11,
-   "fdv": 2389760.0,
-   "volume_24h": 49448.67,
-   "volume_5m": 565.32,
-   "buys_5m": 0,
-   "sells_5m": 1,
-   "buy_ratio": 0.0,
-   "turnover": 0.2704313361838493,
-   "age_hours": 1629.952694449822,
-   "confidence": 0.0,
-   "why": [
-    "5m momentum -0.9% below entry threshold"
-   ],
-   "signal": "AVOID",
-   "risk_band": "ELEVATED",
-   "risk_score": 70,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "warn",
-     "detail": "$182,851 in the pool"
-    },
-    {
-     "name": "Supply overhang",
-     "level": "ok",
-     "detail": "13x more token value than pool depth"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "ok",
-     "detail": "turnover 0.3x liquidity in 24h"
-    },
-    {
-     "name": "Slippage",
-     "level": "ok",
-     "detail": "0.28% on a $24 order"
-    },
-    {
-     "name": "Mint authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Freeze authority",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Holder concentration",
-     "level": "unknown",
-     "detail": "not checked"
-    },
-    {
-     "name": "Sell simulation",
-     "level": "unknown",
-     "detail": "not checked"
-    }
-   ],
-   "badges": [],
-   "blocked_by": [
-    "24h volume $49,449 below floor $50,000",
-    "sell pressure: buy/sell ratio 0.00"
-   ]
-  },
-  {
-   "mint": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump",
-   "symbol": "CRAP",
-   "price": 3.509e-05,
-   "change_5m": -0.02,
-   "change_1h": -0.2444,
-   "change_24h": 0.426,
-   "liquidity": 11600.65,
-   "fdv": 34953.0,
-   "volume_24h": 502512.03,
-   "volume_5m": 100.67,
-   "buys_5m": 26,
-   "sells_5m": 27,
-   "buy_ratio": 0.9629629629629629,
-   "turnover": 43.31757530828014,
-   "age_hours": 22.07630557252301,
-   "confidence": 0.0,
-   "why": [
-    "5m momentum -2.0% below entry threshold"
-   ],
-   "signal": "AVOID",
-   "risk_band": "DANGER",
-   "risk_score": 35,
-   "risk_factors": [
-    {
-     "name": "Liquidity depth",
-     "level": "danger",
-     "detail": "$11,601 in the pool"
-    },
-    {
-     "name": "Supply overhang",
-     "level": "ok",
-     "detail": "3x more token value than pool depth"
-    },
-    {
-     "name": "Volume anomaly",
-     "level": "warn",
-     "detail": "turnover 43.3x liquidity in 24h"
-    },
-    {
-     "name": "Slippage",
-     "level": "ok",
-     "detail": "0.66% on a $24 order"
+     "detail": "turnover 0.0x liquidity in 24h"
     },
     {
      "name": "Mint authority",
@@ -2090,16 +1981,620 @@
    ],
    "badges": [
     "DANGER",
-    "HIGH VOLUME"
+    "NEW PAIR"
    ],
    "blocked_by": [
-    "pair is 22.1h old, under the 24h minimum",
-    "liquidity $11,601 below floor $60,000"
+    "pair is 1.6h old, under the 24h minimum",
+    "liquidity $0 below floor $60,000"
    ]
+  },
+  {
+   "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+   "symbol": "PUNCH",
+   "price": 0.9117,
+   "change_5m": 0.0,
+   "change_1h": 0.0,
+   "change_24h": -0.10060000000000001,
+   "liquidity": 285750150.1,
+   "fdv": 911799474.0,
+   "volume_24h": 0.01,
+   "volume_5m": 0.0,
+   "buys_5m": 0,
+   "sells_5m": 0,
+   "buy_ratio": 1.0,
+   "turnover": 3.499560716416225e-11,
+   "age_hours": 16.653179415067036,
+   "confidence": 0.0,
+   "why": [
+    "5m momentum 0.0% below entry threshold"
+   ],
+   "signal": "AVOID",
+   "risk_band": "ELEVATED",
+   "risk_score": 70,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "ok",
+     "detail": "$285,750,150 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "ok",
+     "detail": "3x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 0.0x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "ok",
+     "detail": "0.25% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [],
+   "blocked_by": [
+    "pair is 16.7h old, under the 24h minimum",
+    "24h volume $0 below floor $50,000",
+    "FDV $911,799,474 above cap $300,000,000"
+   ]
+  },
+  {
+   "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+   "symbol": "snowball",
+   "price": 0.0004622,
+   "change_5m": -0.0018,
+   "change_1h": 0.0068000000000000005,
+   "change_24h": 9.39,
+   "liquidity": 108408.4,
+   "fdv": 434514.0,
+   "volume_24h": 784101.61,
+   "volume_5m": 321.59,
+   "buys_5m": 9,
+   "sells_5m": 4,
+   "buy_ratio": 2.25,
+   "turnover": 7.2328492072570025,
+   "age_hours": 8652.75095718364,
+   "confidence": 0.0,
+   "why": [
+    "5m momentum -0.2% below entry threshold"
+   ],
+   "signal": "AVOID",
+   "risk_band": "ELEVATED",
+   "risk_score": 70,
+   "risk_factors": [
+    {
+     "name": "Liquidity depth",
+     "level": "warn",
+     "detail": "$108,408 in the pool"
+    },
+    {
+     "name": "Supply overhang",
+     "level": "ok",
+     "detail": "4x more token value than pool depth"
+    },
+    {
+     "name": "Volume anomaly",
+     "level": "ok",
+     "detail": "turnover 7.2x liquidity in 24h"
+    },
+    {
+     "name": "Slippage",
+     "level": "ok",
+     "detail": "0.29% on a $24 order"
+    },
+    {
+     "name": "Mint authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Freeze authority",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Holder concentration",
+     "level": "unknown",
+     "detail": "not checked"
+    },
+    {
+     "name": "Sell simulation",
+     "level": "unknown",
+     "detail": "not checked"
+    }
+   ],
+   "badges": [
+    "BUY PRESSURE"
+   ],
+   "blocked_by": []
   }
  ],
  "events": [
   {
+   "at": 1797230617.0804186,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 375 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 375,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 375
+   }
+  },
+  {
+   "at": 1797230617.0804186,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230572.0820448,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 378 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 378,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 378
+   }
+  },
+  {
+   "at": 1797230572.0820448,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230527.081953,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 377 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 377,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 377
+   }
+  },
+  {
+   "at": 1797230527.081953,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230482.081866,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 377 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 377,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 377
+   }
+  },
+  {
+   "at": 1797230482.081866,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230437.0817778,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 377 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 377,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 377
+   }
+  },
+  {
+   "at": 1797230437.0817778,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230392.0816877,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 377 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 377,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 377
+   }
+  },
+  {
+   "at": 1797230392.0816877,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230347.0816088,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 378 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 378,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 378
+   }
+  },
+  {
+   "at": 1797230347.0816088,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230302.081521,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 378 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 378,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 378
+   }
+  },
+  {
+   "at": 1797230302.081521,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230257.0814285,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 379 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 379,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 379
+   }
+  },
+  {
+   "at": 1797230257.0814285,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230212.081338,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 377 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 377,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 377
+   }
+  },
+  {
+   "at": 1797230212.081338,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230167.0812497,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 375 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 375,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 375
+   }
+  },
+  {
+   "at": 1797230167.0812497,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230122.081152,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 381 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 381,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 381
+   }
+  },
+  {
+   "at": 1797230122.081152,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230077.081057,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 381 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 381,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 381
+   }
+  },
+  {
+   "at": 1797230077.081057,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797230032.0809717,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 380 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 380,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 380
+   }
+  },
+  {
+   "at": 1797230032.0809717,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797229987.0808773,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 380 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 380,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 380
+   }
+  },
+  {
+   "at": 1797229987.0808773,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797229942.0807867,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 377 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 377,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 377
+   }
+  },
+  {
+   "at": 1797229942.0807867,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797229897.0806952,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 376 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 376,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 376
+   }
+  },
+  {
+   "at": 1797229897.0806952,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797229852.0806024,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 376 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 376,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 376
+   }
+  },
+  {
+   "at": 1797229852.0806024,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797229807.0805202,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 377 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 377,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 377
+   }
+  },
+  {
+   "at": 1797229807.0805202,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797229762.0804274,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 379 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 379,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 379
+   }
+  },
+  {
+   "at": 1797229762.0804274,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
+   "at": 1797229717.0803204,
+   "kind": "scan",
+   "symbol": "",
+   "mint": "",
+   "message": "scan complete \u2014 381 seen, 0 shortlisted, 0 tradable",
+   "detail": {
+    "scanned": 381,
+    "shortlisted": 0,
+    "candidates": 0,
+    "entered": 0,
+    "rejected": 381
+   }
+  },
+  {
+   "at": 1797229717.0803204,
+   "kind": "warn",
+   "symbol": "FROG",
+   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
+   "message": "no quote for FROG; holding",
+   "detail": {}
+  },
+  {
    "at": 1797179222.231979,
    "kind": "scan",
    "symbol": "",
@@ -2511,468 +3006,6 @@
   },
   {
    "at": 1797178412.2320943,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797178367.231996,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 388 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 388,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 388
-   }
-  },
-  {
-   "at": 1797178367.231996,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797178322.2318935,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 387 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 387,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 387
-   }
-  },
-  {
-   "at": 1797178322.2318935,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128978.5627198,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 397 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 397,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 397
-   }
-  },
-  {
-   "at": 1797128978.5627198,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128933.5645676,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 398 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 398,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 398
-   }
-  },
-  {
-   "at": 1797128933.5645676,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128888.5644834,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 398 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 398,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 398
-   }
-  },
-  {
-   "at": 1797128888.5644834,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128843.564359,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 397 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 397,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 397
-   }
-  },
-  {
-   "at": 1797128843.564359,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128798.5642428,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 396 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 396,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 396
-   }
-  },
-  {
-   "at": 1797128798.5642428,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128753.5641465,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 394 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 394,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 394
-   }
-  },
-  {
-   "at": 1797128753.5641465,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128708.5640726,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 395 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 395,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 395
-   }
-  },
-  {
-   "at": 1797128708.5640726,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128663.5639799,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 397 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 397,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 397
-   }
-  },
-  {
-   "at": 1797128663.5639799,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128618.5638635,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 395 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 395,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 395
-   }
-  },
-  {
-   "at": 1797128618.5638635,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128573.5637858,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 395 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 395,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 395
-   }
-  },
-  {
-   "at": 1797128573.5637858,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128528.563704,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 394 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 394,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 394
-   }
-  },
-  {
-   "at": 1797128528.563704,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128483.5636091,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 395 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 395,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 395
-   }
-  },
-  {
-   "at": 1797128483.5636091,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128438.5635328,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 396 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 396,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 396
-   }
-  },
-  {
-   "at": 1797128438.5635328,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128393.563426,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 397 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 397,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 397
-   }
-  },
-  {
-   "at": 1797128393.563426,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128348.5633125,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 398 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 398,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 398
-   }
-  },
-  {
-   "at": 1797128348.5633125,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128303.5631168,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 399 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 399,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 399
-   }
-  },
-  {
-   "at": 1797128303.5631168,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128258.5630367,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 396 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 396,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 396
-   }
-  },
-  {
-   "at": 1797128258.5630367,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128213.562948,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 396 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 396,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 396
-   }
-  },
-  {
-   "at": 1797128213.562948,
-   "kind": "warn",
-   "symbol": "FROG",
-   "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
-   "message": "no quote for FROG; holding",
-   "detail": {}
-  },
-  {
-   "at": 1797128168.5628493,
-   "kind": "scan",
-   "symbol": "",
-   "mint": "",
-   "message": "scan complete \u2014 396 seen, 0 shortlisted, 0 tradable",
-   "detail": {
-    "scanned": 396,
-    "shortlisted": 0,
-    "candidates": 0,
-    "entered": 0,
-    "rejected": 396
-   }
-  },
-  {
-   "at": 1797128168.5628493,
    "kind": "warn",
    "symbol": "FROG",
    "mint": "AC4R6TfLntx4MPwTZvwBzNshkaH6yDZ3d1t6Re7CrTDo",
@@ -3007,7 +3040,7 @@
  },
  "run": {
   "started_at": 1788173916.409113,
-  "days": 104.22810746309933,
+  "days": 104.82295729798024,
   "cycles": 84,
   "tokens_seen": 31001
  },
@@ -3020,7 +3053,7 @@
   "target_multiple": 3.0,
   "min_entry_score": 0.45
  },
- "generated_at": 1797179224.8939247,
+ "generated_at": 1797230619.9196584,
  "bankroll": 477.8564117548744,
  "cash": 398.9554994695583,
  "open_cost": 78.90091228531611,
@@ -3039,7 +3072,7 @@
    "cost_usd": 44.672605233297624,
    "peak_price": 0.0001678,
    "took_profit": false,
-   "age_hours": 2494.4782664604318,
+   "age_hours": 2508.7546624975735,
    "unverified": [
     "LP not confirmed locked or burned (rug risk)",
     "holder distribution unknown"
